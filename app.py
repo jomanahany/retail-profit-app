@@ -32,7 +32,7 @@ st.set_page_config(page_title="Order Profitability Checker", page_icon="🛒", l
 @st.cache_resource(show_spinner="Loading model…")
 def load_bundle():
     if not MODEL_PATH.exists():
-        return None
+        return None  # model file is in the repo root
     return joblib.load(MODEL_PATH)
 
 
