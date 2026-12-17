@@ -1,0 +1,9 @@
+# scikit-learn must match the version that saved models/retail_profit_model.joblib
+scikit-learn==1.9.1
+streamlit>=1.45
+pandas>=2.2
+numpy>=2.0
+scipy>=1.13
+matplotlib>=3.9
+shap>=0.46
+joblib>=1.4
