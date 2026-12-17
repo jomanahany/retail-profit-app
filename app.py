@@ -21,7 +21,7 @@ sys.path.insert(0, str(APP_DIR))
 import retail_features as rf  # noqa: E402  (must be importable to unpickle the model)
 from sklearn.ensemble import HistGradientBoostingClassifier, RandomForestClassifier  # noqa: E402
 
-MODEL_PATH = APP_DIR / "models" / "retail_profit_model.joblib"
+MODEL_PATH = APP_DIR / "retail_profit_model.joblib"
 
 st.set_page_config(page_title="Order Profitability Checker", page_icon="🛒", layout="wide")
 
